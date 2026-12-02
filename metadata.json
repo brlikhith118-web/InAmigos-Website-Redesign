@@ -1,0 +1,6 @@
+{
+  "name": "IAF Digital Experience Lab",
+  "description": "Website UX Audit & Redesign Proposal for InAmigos Foundation — From Digital Presence to Digital Impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
